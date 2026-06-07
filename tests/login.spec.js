@@ -12,7 +12,9 @@ test('login' , async({ page }) =>{
    await page.getByPlaceholder('Username').fill('Admin');
   await page.getByPlaceholder('Password').fill('admin123');
   await page.getByRole('button', {name: 'Login'}).click();
-
   await expect(page.getByText('Dashboard')).toBeVisible;
-
 })
+
+
+
+
